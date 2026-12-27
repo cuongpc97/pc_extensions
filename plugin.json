@@ -6,12 +6,12 @@
   },
   "data": [
     {
-      "name": "wikicv",
+      "name": "Wikicv",
       "author": "vBook",
       "path": "https://raw.githubusercontent.com/cuongpc97/pc_extensions/main/wikidich-app/plugin.zip",
       "version": 11,
       "source": "https://truyenwikidich.com",
-      "icon": "https://raw.githubusercontent.com/cuongpc97/pc_extensions/main/wikidich-app/icon.png",
+      "icon": "https://raw.githubusercontent.com/cuongpc97/pc_extensions/main/wikidich-app/icon-app.png",
       "description": "Đọc truyện trên trang app Wiki Dịch",
       "type": "novel",
       "locale": "vi_VN"
@@ -39,7 +39,7 @@
       "locale": "vi_VN"
     },
     {
-      "name": "sangtacviet",
+      "name": "SángTácViệt",
       "author": "QuocBao",
       "path": "https://raw.githubusercontent.com/cuongpc97/pc_extensions/main/sangtacviet/plugin.zip",
       "version": 9,

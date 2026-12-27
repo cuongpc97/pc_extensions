@@ -11,17 +11,18 @@ Mỗi nguồn là một folder:
 | File | Dùng để |
 |---|---|
 | `plugin.zip` | Gói app tải về và chạy |
-| `icon.png` | Logo hiện trong app |
+| `icon.png` | Logo của bản gốc |
+| `icon-app.png` | Logo riêng của app, nếu có thì `icon` trong `plugin.json` ở gốc trỏ tới file này |
 | `plugin.json`, `src/` | Nội dung bên trong `plugin.zip`, để xem và sửa. Nguồn có `"encrypt": true` thì `src/` đã bị mã hóa |
 
 ## Danh sách
 
 | Tên | Folder | Phiên bản | Tác giả | Bản gốc |
 |---|---|---|---|---|
-| wikicv | `wikidich-app` | 11 | vBook | [Darkrai9x/vbook-extensions](https://github.com/Darkrai9x/vbook-extensions/tree/master/wikidich-app) |
+| Wikicv | `wikidich-app` | 11 | vBook | [Darkrai9x/vbook-extensions](https://github.com/Darkrai9x/vbook-extensions/tree/master/wikidich-app) |
 | Truyện Dịch AI | `truyendich-ai` | 5 | hieu05 | [yae-miko-313/ext-vbook](https://github.com/yae-miko-313/ext-vbook/tree/main/extensions/novel/truyendich.ai) |
 | Kho Truyện Chữ | `khotruyenchu` | 8 | B | [dat-bi/ext-vbook](https://github.com/dat-bi/ext-vbook/tree/main/extensions/khotruyenchu) |
-| sangtacviet | `sangtacviet` | 9 | QuocBao | [BaoBao666888/ext-vbook-w](https://github.com/BaoBao666888/ext-vbook-w/tree/main/stvapp) |
+| SángTácViệt | `sangtacviet` | 9 | QuocBao | [BaoBao666888/ext-vbook-w](https://github.com/BaoBao666888/ext-vbook-w/tree/main/stvapp) |
 
 ## Tên hiển thị
 
