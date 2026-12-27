@@ -6,7 +6,7 @@
   },
   "data": [
     {
-      "name": "[APP] Wikidich",
+      "name": "Wikidich",
       "author": "vBook",
       "path": "https://raw.githubusercontent.com/putpin/pc_extensions/main/wikidich-app/plugin.zip",
       "version": 11,
@@ -28,7 +28,7 @@
       "locale": "vi_VN"
     },
     {
-      "name": "TruyenDich.AI",
+      "name": "Truyện Dịch AI",
       "author": "hieu05",
       "path": "https://raw.githubusercontent.com/putpin/pc_extensions/main/truyendich-ai/plugin.zip",
       "version": 5,
