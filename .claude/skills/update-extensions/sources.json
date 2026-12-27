@@ -1,6 +1,6 @@
 {
   "wikidich-app": "https://raw.githubusercontent.com/Darkrai9x/vbook-extensions/master/wikidich-app/plugin.zip",
-  "gaumeoteam": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/gaumeoteam/plugin.zip",
   "truyendich-ai": "https://raw.githubusercontent.com/yae-miko-313/ext-vbook/main/extensions/novel/truyendich.ai/plugin.zip",
-  "khotruyenchu": "https://raw.githubusercontent.com/dat-bi/ext-vbook/main/extensions/khotruyenchu/plugin.zip"
+  "khotruyenchu": "https://raw.githubusercontent.com/dat-bi/ext-vbook/main/extensions/khotruyenchu/plugin.zip",
+  "sangtacviet": "https://raw.githubusercontent.com/BaoBao666888/ext-vbook-w/main/stvapp/plugin.zip"
 }

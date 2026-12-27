@@ -6,24 +6,13 @@
   },
   "data": [
     {
-      "name": "Wikidich",
+      "name": "wikicv",
       "author": "vBook",
       "path": "https://raw.githubusercontent.com/putpin/pc_extensions/main/wikidich-app/plugin.zip",
       "version": 11,
       "source": "https://truyenwikidich.com",
       "icon": "https://raw.githubusercontent.com/putpin/pc_extensions/main/wikidich-app/icon.png",
       "description": "Đọc truyện trên trang app Wiki Dịch",
-      "type": "novel",
-      "locale": "vi_VN"
-    },
-    {
-      "name": "Gấu Mèo Team",
-      "author": "QuocBao",
-      "path": "https://raw.githubusercontent.com/putpin/pc_extensions/main/gaumeoteam/plugin.zip",
-      "version": 1,
-      "source": "https://gaumeoteam.com/",
-      "icon": "https://raw.githubusercontent.com/putpin/pc_extensions/main/gaumeoteam/icon.png",
-      "description": "Đọc truyện trên Gấu Mèo Team",
       "type": "novel",
       "locale": "vi_VN"
     },
@@ -46,6 +35,17 @@
       "source": "https://khotruyenchu.fun/",
       "icon": "https://raw.githubusercontent.com/putpin/pc_extensions/main/khotruyenchu/icon.png",
       "description": "Đọc truyện trên khotruyenchu.fun",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "sangtacviet",
+      "author": "QuocBao",
+      "path": "https://raw.githubusercontent.com/putpin/pc_extensions/main/sangtacviet/plugin.zip",
+      "version": 9,
+      "source": "https://sangtacviet.com",
+      "icon": "https://raw.githubusercontent.com/putpin/pc_extensions/main/sangtacviet/icon.png",
+      "description": "Đọc truyện trên STV App (Vi) ~",
       "type": "novel",
       "locale": "vi_VN"
     }
