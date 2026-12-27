@@ -3,7 +3,7 @@
 App đọc danh sách nguồn từ `plugin.json` ở gốc:
 
 ```
-https://raw.githubusercontent.com/putpin/ngon_nu_extensions/main/plugin.json
+https://raw.githubusercontent.com/putpin/pc_extensions/main/plugin.json
 ```
 
 Mỗi nguồn là một folder:
