@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "name": "Ngôn Nù",
+    "author": "Ngôn Nù",
+    "description": "Nguồn truyện chữ cho app Ngôn Nù"
+  },
+  "data": [
+    {
+      "name": "[APP] Wikidich",
+      "author": "vBook",
+      "path": "https://raw.githubusercontent.com/putpin/ngon_nu_extensions/main/wikidich-app/plugin.zip",
+      "version": 11,
+      "source": "https://truyenwikidich.com",
+      "icon": "https://raw.githubusercontent.com/putpin/ngon_nu_extensions/main/wikidich-app/icon.png",
+      "description": "Đọc truyện trên trang app Wiki Dịch",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Gấu Mèo Team",
+      "author": "QuocBao",
+      "path": "https://raw.githubusercontent.com/putpin/ngon_nu_extensions/main/gaumeoteam/plugin.zip",
+      "version": 1,
+      "source": "https://gaumeoteam.com/",
+      "icon": "https://raw.githubusercontent.com/putpin/ngon_nu_extensions/main/gaumeoteam/icon.png",
+      "description": "Đọc truyện trên Gấu Mèo Team",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "TruyenDich.AI",
+      "author": "hieu05",
+      "path": "https://raw.githubusercontent.com/putpin/ngon_nu_extensions/main/truyendich-ai/plugin.zip",
+      "version": 5,
+      "source": "https://truyendich.store",
+      "icon": "https://raw.githubusercontent.com/putpin/ngon_nu_extensions/main/truyendich-ai/icon.png",
+      "description": "Đọc truyện trên TruyenDich.AI",
+      "type": "novel",
+      "locale": "vi_VN"
+    },
+    {
+      "name": "Kho Truyện Chữ",
+      "author": "B",
+      "path": "https://raw.githubusercontent.com/putpin/ngon_nu_extensions/main/khotruyenchu/plugin.zip",
+      "version": 8,
+      "source": "https://khotruyenchu.fun/",
+      "icon": "https://raw.githubusercontent.com/putpin/ngon_nu_extensions/main/khotruyenchu/icon.png",
+      "description": "Đọc truyện trên khotruyenchu.fun",
+      "type": "novel",
+      "locale": "vi_VN"
+    }
+  ]
+}
