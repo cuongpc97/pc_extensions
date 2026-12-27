@@ -6,7 +6,7 @@
   },
   "data": [
     {
-      "name": "Wikicv",
+      "name": "Wiki CV",
       "author": "vBook",
       "path": "https://raw.githubusercontent.com/cuongpc97/pc_extensions/main/wikidich-app/plugin.zip",
       "version": 11,
@@ -17,7 +17,7 @@
       "locale": "vi_VN"
     },
     {
-      "name": "Truyện Dịch AI",
+      "name": "Truyện dịch AI",
       "author": "hieu05",
       "path": "https://raw.githubusercontent.com/cuongpc97/pc_extensions/main/truyendich-ai/plugin.zip",
       "version": 5,
@@ -28,7 +28,7 @@
       "locale": "vi_VN"
     },
     {
-      "name": "Kho Truyện Chữ",
+      "name": "Truyện chữ",
       "author": "B",
       "path": "https://raw.githubusercontent.com/cuongpc97/pc_extensions/main/khotruyenchu/plugin.zip",
       "version": 8,
@@ -39,7 +39,7 @@
       "locale": "vi_VN"
     },
     {
-      "name": "SángTácViệt",
+      "name": "Sáng tác Việt",
       "author": "QuocBao",
       "path": "https://raw.githubusercontent.com/cuongpc97/pc_extensions/main/sangtacviet/plugin.zip",
       "version": 9,

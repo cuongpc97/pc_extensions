@@ -19,10 +19,10 @@ Mỗi nguồn là một folder:
 
 | Tên | Folder | Phiên bản | Tác giả | Bản gốc |
 |---|---|---|---|---|
-| Wikicv | `wikidich-app` | 11 | vBook | [Darkrai9x/vbook-extensions](https://github.com/Darkrai9x/vbook-extensions/tree/master/wikidich-app) |
-| Truyện Dịch AI | `truyendich-ai` | 5 | hieu05 | [yae-miko-313/ext-vbook](https://github.com/yae-miko-313/ext-vbook/tree/main/extensions/novel/truyendich.ai) |
-| Kho Truyện Chữ | `khotruyenchu` | 8 | B | [dat-bi/ext-vbook](https://github.com/dat-bi/ext-vbook/tree/main/extensions/khotruyenchu) |
-| SángTácViệt | `sangtacviet` | 9 | QuocBao | [BaoBao666888/ext-vbook-w](https://github.com/BaoBao666888/ext-vbook-w/tree/main/stvapp) |
+| Wiki CV | `wikidich-app` | 11 | vBook | [Darkrai9x/vbook-extensions](https://github.com/Darkrai9x/vbook-extensions/tree/master/wikidich-app) |
+| Truyện dịch AI | `truyendich-ai` | 5 | hieu05 | [yae-miko-313/ext-vbook](https://github.com/yae-miko-313/ext-vbook/tree/main/extensions/novel/truyendich.ai) |
+| Truyện chữ | `khotruyenchu` | 8 | B | [dat-bi/ext-vbook](https://github.com/dat-bi/ext-vbook/tree/main/extensions/khotruyenchu) |
+| Sáng tác Việt | `sangtacviet` | 9 | QuocBao | [BaoBao666888/ext-vbook-w](https://github.com/BaoBao666888/ext-vbook-w/tree/main/stvapp) |
 
 ## Tên hiển thị
 
